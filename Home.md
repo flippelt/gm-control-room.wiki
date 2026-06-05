@@ -1,1 +1,39 @@
-Welcome to the gm-control-room wiki!
+# GM Control Room — Wiki
+
+Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação, áudio, Spotify, dados, tracker de combate, notas e tela dos jogadores como PWA.
+
+> **Motor agnóstico de sistema**: nada de regras embutidas no servidor; sistemas RPG vêm do monorepo `@lippelt/srd-*` (D&D 5e, Pathfinder, Lancer, GUMSHOE, Daggerheart e mais).
+
+## Documentação
+
+### Setup
+- [[Quick Start]] — instalação, dev vs produção, `.env`
+- [[Spotify]] — OAuth, escopos, shuffle/repeat, playlists
+- [[Development]] — workspaces, build:shared, scripts
+
+### Conteúdo (campanhas)
+- [[Campaigns]] — schema JSON completo
+- [[Scenes and Treatments]] — text (typewriter/scroll/terminal), color, image, CRT + gating de gênero/época
+- [[Lighting and Atmosphere]] — washes, alerta pulsante, vinheta
+- [[Audio Mixer]] — camadas, loop, autoplay, acessibilidade sensorial
+- [[Shortcuts and Assets]] — atalhos, abrir pasta de assets, custom URLs
+
+### Ferramentas do mestre
+- [[Combat Tracker]] — combatentes, HP/maxHP, status, campos por sistema
+- [[Dice and Roll History]] — roller, regras de sistema, histórico
+- [[GM Notes]] — notas livres persistidas
+- [[RPG Systems]] — registry, lista de sistemas suportados, criar sistema novo
+
+### Display (tela dos jogadores)
+- [[Display and PWA]] — instalação como PWA, audio toggle, dice feed, tracker
+- [[Persistence]] — `.session.json`, auto-reload de campanha
+
+### Arquitetura
+- [[Architecture]] — monorepo, fluxos, socket.io
+- [[Socket Events]] — contrato dos eventos `ServerToClient` e `ClientToServer`
+
+## Repositório
+
+- [Código](https://github.com/flippelt/gm-control-room)
+- [Issues](https://github.com/flippelt/gm-control-room/issues)
+- [SRD Systems (público)](https://github.com/flippelt/gmcr-srd-systems)
