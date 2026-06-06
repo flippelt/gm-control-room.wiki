@@ -18,6 +18,7 @@
 
 **Display**
 - [[Display and PWA]]
+- [[Skins and Themes|Skins-and-Themes]]
 - [[Persistence]]
 
 **Arquitetura**

@@ -26,6 +26,7 @@ Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação
 
 ### Display (tela dos jogadores)
 - [[Display and PWA]] — instalação como PWA, audio toggle, dice feed, tracker
+- [[Skins and Themes|Skins-and-Themes]] — 4 skins (CRT/Magick/Noir/Neon) + modo Auto por gênero
 - [[Persistence]] — `.session.json`, auto-reload de campanha
 
 ### Arquitetura
