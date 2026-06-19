@@ -1,6 +1,6 @@
 # GM Control Room — Wiki
 
-Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação, áudio, Spotify, dados, tracker de combate, notas e tela dos jogadores como PWA.
+Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação, áudio, Spotify (por cena), dados, tracker de combate, clocks, recursos de party, bibliotecas de criaturas/encontros, tabelas aleatórias, notas e tela dos jogadores como PWA.
 
 > **Motor agnóstico de sistema**: nada de regras embutidas no servidor; sistemas RPG vêm do monorepo `@lippelt/srd-*` (D&D 5e, Pathfinder, Lancer, GUMSHOE, Daggerheart e mais).
 
@@ -20,6 +20,11 @@ Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação
 
 ### Ferramentas do mestre
 - [[Combat Tracker]] — combatentes, HP/maxHP, status, campos por sistema
+- [[Creature Library|Creature-Library]] — banco de NPCs/monstros (import 5etools), reutilizável entre sessões
+- [[Encounter Library|Encounter-Library]] — grupos prontos pra re-jogar
+- [[Clocks]] — contadores de progresso estilo Blades/PbtA
+- [[Party Resources|Party-Resources]] — pools de party/sessão declarados pelo sistema (ex.: Glory/Ruin)
+- [[Random Tables|Random-Tables]] — rolador de tabelas (loot, encontros, rumores)
 - [[Dice and Roll History]] — roller, regras de sistema, histórico
 - [[GM Notes]] — notas livres persistidas
 - [[RPG Systems]] — registry, lista de sistemas suportados, criar sistema novo

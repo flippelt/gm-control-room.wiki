@@ -80,6 +80,21 @@ Lista de dispositivos Spotify Connect ativos. Clique pra transferir playback. Se
 
 Botão expansível "▸ Playlists". Carrega sob demanda (até 50). Clique numa playlist → toca via `contextUri`.
 
+### Trilha por cena
+
+Cada cena da campanha pode ter uma trilha do Spotify vinculada (`SceneMusic`: um URI de contexto + nome amigável). Ao **ativar** a cena, o servidor manda tocar esse contexto no dispositivo ativo — a música acompanha a troca de cena automaticamente.
+
+- Vincular/desvincular pelo painel: `setSceneMusic(sceneId, music | null)`.
+- Persiste em `.scene-music.json`, indexado por campanha (sobrevive a trocas). Ver [[Persistence]].
+- Sem dispositivo ativo ou sem Premium, a ativação da cena ignora a trilha silenciosamente.
+
+```ts
+interface SceneMusic {
+  uri: string    // ex.: 'spotify:playlist:...'
+  name?: string  // rótulo pra UI
+}
+```
+
 ## Endpoints REST (server)
 
 | Método | Rota | O que faz |

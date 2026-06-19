@@ -107,6 +107,64 @@ setNotes: (text: string) => void
 
 Substitui o texto inteiro. Cap em 16384 chars.
 
+### Clocks
+
+```ts
+addClock: (name: string, segments: number) => void
+updateClock: (id: string, patch: { filled?, name?, segments?, color? }) => void
+removeClock: (id: string) => void
+clearClocks: () => void
+```
+
+Ver [[Clocks]]. Estado em `SessionState.clocks`, persiste no `.session.json`.
+
+### Party Resources
+
+```ts
+setPartyResource: (key: string, value: number) => void
+```
+
+Clampado por `min`/`max` do `PartyResourceDef` do sistema ativo. Ver [[Party Resources|Party-Resources]].
+
+### Biblioteca de criaturas
+
+```ts
+importCreature5e: (rawJson: string, systemOverride?: string) => void
+saveCreature: (entry: Omit<CreatureLibraryEntry, 'id' | 'createdAt'>) => void
+deleteCreature: (id: string) => void
+spawnCombatantFromCreature: (creatureId: string, initiative: number) => void
+```
+
+Persiste em `.creatures.json` (global). Ver [[Creature Library|Creature-Library]].
+
+### Biblioteca de encontros
+
+```ts
+saveEncounter: (entry: { name, system, combatants, notes? }) => void
+deleteEncounter: (id: string) => void
+spawnEncounter: (id: string) => void
+```
+
+Persiste em `.encounters.json` (global). Ver [[Encounter Library|Encounter-Library]].
+
+### Tabelas aleatórias
+
+```ts
+saveTable: (entry: { name: string; entries: string[] }) => void
+updateTable: (id: string, patch: { name?: string; entries?: string[] }) => void
+deleteTable: (id: string) => void
+```
+
+Persiste em `.tables.json` (global). A rolagem é local no cliente. Ver [[Random Tables|Random-Tables]].
+
+### Trilha por cena (Spotify)
+
+```ts
+setSceneMusic: (sceneId: string, music: SceneMusic | null) => void
+```
+
+Vincula um contexto do Spotify a uma cena; ao ativar a cena, o servidor manda tocar. Persiste em `.scene-music.json` (indexado por campanha). Ver [[Spotify]].
+
 ## REST endpoints (não-socket)
 
 Pra completar a referência:

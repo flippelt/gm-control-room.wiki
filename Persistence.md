@@ -11,9 +11,24 @@ Arquivo na raiz do monorepo (gitignored). Contém um snapshot da sessão atual:
   "lighting": { "colorWash": "#7a0b0b", "intensity": 0.4, "alert": false, "vignette": true },
   "audio": [ /* layers com estado playing/volume atual */ ],
   "tracker": { "combatants": [...], "turnIndex": 0, "round": 1, "active": false },
+  "clocks": [ /* anéis de progresso */ ],
+  "partyResources": { "glory": 3, "ruin": 1 },
   "notes": "Pista do livro de Armitage..."
 }
 ```
+
+## Arquivos globais (não vinculados à campanha)
+
+Estes vivem na raiz do monorepo (gitignored) e **não** trocam quando você muda de campanha — são bibliotecas que crescem ao longo do tempo:
+
+| Arquivo | Conteúdo | Página |
+|---|---|---|
+| `.creatures.json` | Biblioteca de criaturas | [[Creature-Library]] |
+| `.encounters.json` | Biblioteca de encontros | [[Encounter-Library]] |
+| `.tables.json` | Tabelas aleatórias | [[Random-Tables]] |
+| `.scene-music.json` | Trilha por cena (indexado por campanha) | [[Spotify]] |
+
+Todos com escrita debounced (500ms), exceto `.scene-music.json` (volume baixo, escrita direta). Já `clocks` e `partyResources` ficam dentro do `.session.json` — são estado de sessão, não biblioteca.
 
 ## Quando salva
 

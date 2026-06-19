@@ -12,6 +12,11 @@
 
 **Ferramentas**
 - [[Combat Tracker]]
+- [[Creature Library|Creature-Library]]
+- [[Encounter Library|Encounter-Library]]
+- [[Clocks]]
+- [[Party Resources|Party-Resources]]
+- [[Random Tables|Random-Tables]]
 - [[Dice and Roll History]]
 - [[GM Notes]]
 - [[RPG Systems]]
