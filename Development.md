@@ -79,6 +79,28 @@ npm test -- --watch                         # watch mode
 
 Targets atuais: parser de dados, gating de tratamento, tools (tracker), validate, spotify auth + api.
 
+## Gotchas conhecidos
+
+### Arrastar os cards do painel só funciona no build (não no dev)
+
+O **painel do mestre** (`Control`) usa **react-grid-layout** pra deixar os cards
+**arrastáveis e minimizáveis** (layout persiste global no servidor, `.layout.json`).
+
+⚠️ **O arraste NÃO funciona em `npm run dev` (Vite/:5173).** O `React.StrictMode`
+faz double-mount em dev, o que desconecta os listeners do `react-draggable` — o
+cursor vira mãozinha mas o card não move. **É só artefato de desenvolvimento.**
+
+Pra testar/usar o arraste, rode o **build de produção** (que é como o GM Control
+Room roda self-hosted):
+
+```bash
+npm run build && npm start    # serve client/dist + socket na :4000
+```
+
+Abra `http://localhost:4000/control`. Minimizar, resetar e persistência funcionam
+em ambos os modos; só o **drag** depende do build. Se um dia o arraste no dev for
+necessário, remover o `<StrictMode>` de `client/src/main.tsx`.
+
 ## CI
 
 GitHub Actions `.github/workflows/ci.yml`:
