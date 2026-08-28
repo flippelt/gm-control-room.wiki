@@ -43,3 +43,5 @@ Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação
 - [Código](https://github.com/flippelt/gm-control-room)
 - [Issues](https://github.com/flippelt/gm-control-room/issues)
 - [SRD Systems (público)](https://github.com/flippelt/gmcr-srd-systems)
+- [session-kit](https://github.com/flippelt/session-kit) — um YAML de sessão emite a campanha deste painel
+- [rpg-prop-kit](https://www.npmjs.com/package/rpg-prop-kit) — CRT das cenas
