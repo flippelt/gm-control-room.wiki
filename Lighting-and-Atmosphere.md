@@ -2,6 +2,8 @@
 
 Camada de iluminação/clima **sobreposta** à cena ativa. Permite o mestre injetar tensão sem trocar a cena visível.
 
+![Lavagem **Tensão** + vinheta sobre a carta de Arkham](images/lighting-wash.png)
+
 ## Campos
 
 ```ts

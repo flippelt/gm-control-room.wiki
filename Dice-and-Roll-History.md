@@ -2,6 +2,14 @@
 
 Roller de dados + histórico, com integração opcional às regras do sistema ativo.
 
+![Presets de dados do sistema ativo (D&D 5e 2024)](images/dice-roller.png)
+
+![Histórico de rolagens no painel do mestre](images/roll-history.png)
+
+Na tela dos jogadores a rolagem mais recente entra no feed da borda inferior:
+
+![Feed de dados + tracker na tela dos jogadores](images/display-combat.png)
+
 ## Painel: Dice Roller
 
 ### Notação livre

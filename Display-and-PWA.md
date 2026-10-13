@@ -2,6 +2,10 @@
 
 Rota `/display` — tela dedicada para a TV/projetor/tablet apontado pros jogadores.
 
+![Cena typewriter na tela dos jogadores](images/scene-typewriter.png)
+
+![Combate na tela dos jogadores: tracker móvel, clocks e feed de dados](images/display-combat.png)
+
 ## Funcionalidades
 
 - **Cena ativa** renderizada em fullscreen (text/color/image/CRT).

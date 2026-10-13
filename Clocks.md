@@ -4,6 +4,12 @@ Clocks no estilo *Blades in the Dark* / PbtA: anéis segmentados que o mestre pr
 
 São independentes do sistema RPG ativo — servem pra qualquer mesa.
 
+![Clock **Ritual da torre** (3/6) no painel do mestre](images/clocks.png)
+
+Na tela dos jogadores o mesmo clock aparece como painel móvel no canto:
+
+![Clock visível na tela dos jogadores, junto do tracker](images/display-combat.png)
+
 ## Criar um clock
 
 Form no painel **Clocks** (controle):

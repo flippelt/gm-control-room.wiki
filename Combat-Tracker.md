@@ -2,6 +2,10 @@
 
 Painel de iniciativa e status para combate (e situações fora de combate também — pode usar pra rastrear NPCs em cena qualquer).
 
+![Tracker no painel do mestre, combate ativo (D&D 5e 2024)](images/combat-tracker.png)
+
+![Dashboard com iniciativa em andamento](images/combat-dashboard.png)
+
 ## Adicionar combatente
 
 Form abaixo da lista:
@@ -78,6 +82,8 @@ Toda mudança de iniciativa dispara `reorder()` — ordena por iniciativa desc, 
 ## Display side (tela dos jogadores)
 
 `TrackerPanel` mostra a lista de combatentes na lateral direita quando combate está **ativo**. Visível só pro grupo, sem revelar HP de NPCs.
+
+![Tela dos jogadores: turno atual, ordem de iniciativa, clock e última rolagem](images/display-combat.png)
 
 ## Eventos socket
 

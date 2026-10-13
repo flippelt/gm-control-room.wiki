@@ -2,6 +2,12 @@
 
 O painel do mestre e a tela dos jogadores aceitam **4 skins (temas visuais)** + um modo **Auto** que deriva do gênero da campanha. Selecionável no toggle pill no header do Control.
 
+![Skin **Magick** — campanha fantasy (A Torre de Vaelhar)](images/skin-magick.png)
+
+![Skin **Neon** — campanha sci-fi (Contrato em Cradle)](images/skin-neon.png)
+
+A campanha de horror cósmico (Arkham) deriva **Noir** no modo Auto — ver o painel em [[Home]].
+
 ## Skins disponíveis
 
 | Skin | Look | Fontes | Recomendado pra |

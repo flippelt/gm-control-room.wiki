@@ -2,6 +2,10 @@
 
 Cada cena tem um `treatment` que define como ela é renderizada na tela dos jogadores.
 
+![Tratamento `text` / typewriter — a carta de Arkham](images/scene-typewriter.png)
+
+![Tratamento `image` — mapa de Arkham](images/display-image.png)
+
 ## Tipos
 
 ### `text`

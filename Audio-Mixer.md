@@ -2,6 +2,8 @@
 
 Sistema de camadas de áudio independentes (ambientes, drones, efeitos), tocadas na **tela dos jogadores** (não no painel do mestre).
 
+![Camadas de áudio na edição da campanha (drone + batimento)](images/audio-layers.png)
+
 ## Configuração na campanha
 
 ```jsonc

@@ -4,6 +4,14 @@ Painel de controle de RPG de mesa em tempo real: cenas adaptativas, iluminação
 
 > **Motor agnóstico de sistema**: nada de regras embutidas no servidor; sistemas RPG vêm do monorepo `@lippelt/srd-*` (D&D 5e, Pathfinder, Lancer, GUMSHOE, Daggerheart e mais).
 
+## Telas
+
+![Painel do mestre — campanha Arkham, cards arrastáveis](images/master-dashboard.png)
+
+![Tela dos jogadores — cena typewriter (A carta)](images/scene-typewriter.png)
+
+![Tela dos jogadores — combate, clocks e feed de dados](images/display-combat.png)
+
 ## Documentação
 
 ### Setup

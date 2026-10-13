@@ -24,6 +24,10 @@ Sobe server na porta **4000** (Express + Socket.io) e client na **5173** (Vite).
 - Controle: http://localhost:5173/control
 - Tela dos jogadores: http://localhost:5173/display
 
+![Painel do mestre em /control](images/master-dashboard.png)
+
+![Tela dos jogadores em /display](images/scene-typewriter.png)
+
 ## Modo produção
 
 ```bash
