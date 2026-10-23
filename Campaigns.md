@@ -2,6 +2,19 @@
 
 Uma campanha é um arquivo `.json` em `campaigns/`. O id da campanha é o nome do arquivo sem extensão.
 
+## Editar pelo painel
+
+Não precisa abrir o JSON: **Editar campanha** e **Nova campanha**, no topo do painel do mestre, abrem o editor. À esquerda fica o menu: **⚙ Geral** e uma linha por cena, com o que ela mostra (`texto · auto`, `imagem · arkham-map.svg`…). À direita, só o item escolhido.
+
+![Editor da campanha no ⚙ Geral, com o bloco Campanha aberto](images/campaign-editor-geral.png)
+
+- **⚙ Geral** reúne o que vale para a campanha inteira, em blocos que começam fechados e dizem o que há dentro: **Campanha** (título, id, gênero, época, sistema), **Dados** (presets próprios), **Áudio** (camadas) e **Atalhos**.
+- **Cada cena** abre com a miniatura da tela dos jogadores, a mesma que o `/display` vai mostrar. Clique nela para abrir o bloco **Tela** (tipo, texto, cor, imagem ou linhas do CRT). Se o gênero e a época bloqueiam CRT, a legenda avisa.
+- **← / →** passam de um item ao outro; **↑ ↓ ✕** no topo da cena mudam a ordem ou removem; **+ Nova cena** cria e já abre.
+- **Salvar** grava o `.json` em `campaigns/` e recarrega a campanha.
+
+![Cena com a prévia da tela dos jogadores](images/campaign-editor-cena.png)
+
 ## Schema completo
 
 ```jsonc
